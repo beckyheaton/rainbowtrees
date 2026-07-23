@@ -113,7 +113,7 @@ a:hover { color: var(--muted); }
 .site-nav ul {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;   /* menu centred */
+  justify-content: flex-start;
   gap: 1.5rem;
   margin: 0;
   padding-block: 0.75rem;
@@ -127,6 +127,15 @@ a:hover { color: var(--muted); }
 }
 .site-nav a:hover,
 .site-nav a[aria-current="page"] { color: var(--muted); }
+
+/* Scroll down arrow */
+.scroll-down-item {
+  margin-left: auto;
+}
+.scroll-down-arrow {
+  font-size: 1.25rem;
+  color: var(--green-dark);
+}
 
 /* ---- Page banner (inner pages) ---------------------------- */
 
